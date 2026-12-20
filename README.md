@@ -1,5 +1,7 @@
 # AWS 3-Tier Architecture with Terraform
 
+> Based on day 28 of [Terraform-Full-Course-Aws](https://github.com/piyushsachdeva/Terraform-Full-Course-Aws) by Piyush Sachdeva (MIT). I used it to learn, then changed the setup, fixed the scripts and updated the RDS version.
+
 Highly available 3-tier web app on AWS (Node.js frontend, Go backend, PostgreSQL), provisioned with Terraform.
 
 ![AWS 3-Tier Architecture](aws-3-tier-architecture.png)
