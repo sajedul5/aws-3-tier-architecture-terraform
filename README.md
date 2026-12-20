@@ -6,7 +6,7 @@ Highly available 3-tier web app on AWS (Node.js frontend, Go backend, PostgreSQL
 
 ![AWS 3-Tier Architecture](aws-3-tier-architecture.png)
 
-## What I Built
+## What it includes
 
 - Modular Terraform: VPC, Security Groups, IAM, ALB, ASG, RDS, Secrets Manager, Bastion
 - VPC across 2 AZs with public, frontend, backend, and database subnets
